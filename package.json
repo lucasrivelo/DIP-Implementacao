@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@faker-js/faker": "^10.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "inversify": "^7.11.0",
+    "nodemailer": "^7.0.12",
+    "reflect-metadata": "^0.2.2",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.3",
+    "@types/nodemailer": "^7.0.4",
+    "@types/reflect-metadata": "^0.0.5",
+    "@types/winston": "^2.4.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.17"
+  },
+  "scripts": {
+    "dev": "ts-node src/main.ts",
+    "test": "vitest"
+  }
+}
